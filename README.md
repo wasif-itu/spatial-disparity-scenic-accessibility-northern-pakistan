@@ -37,21 +37,35 @@ The notebook resolves the project root automatically when launched from the repo
 
 ## Results
 
-### Scenic Potential
+The figures below are extracted from the rendered outputs of `notebooks/final_spi_ai_submission.ipynb`.
 
-![Scenic Potential Index maps](outputs/figures/poc_scenic_spi_maps.png)
+### Scenic Potential Raster
 
-### Scenic Potential and Accessibility
+![Scenic Potential Index raster](docs/readme_assets/01_spi_raster.png)
 
-![SPI and Accessibility maps](outputs/figures/pilot_ai_spi_maps.png)
+### SPI and Accessibility Raster Summary
+
+![SPI and Accessibility raster summary](docs/readme_assets/02_spi_ai_raster_summary.png)
+
+### Tehsil-Level SPI, Accessibility, and Gap
+
+![Tehsil-level SPI, accessibility, and gap maps](docs/readme_assets/03_tehsil_spi_ai_gap_maps.png)
+
+### Local Spatial Clustering
+
+![LISA cluster maps for SPI, accessibility, and gap index](docs/readme_assets/04_lisa_cluster_maps.png)
 
 ### Priority Regions
 
-![Priority high-scenic low-accessibility regions](outputs/processed/pilot_priority_map_v2.png)
+![Priority high-scenic low-accessibility regions](docs/readme_assets/05_priority_regions.png)
 
-### Spatial Clustering
+### Sensitivity Analysis
 
-![Local spatial autocorrelation clusters](outputs/figures/pilot_lisa_clusters.png)
+![SPI weighting sensitivity and priority stability](docs/readme_assets/06_sensitivity_analysis.png)
+
+### Bivariate SPI-AI Classes
+
+![Bivariate SPI-AI classes](docs/readme_assets/07_bivariate_spi_ai_classes.png)
 
 ## Setup
 
