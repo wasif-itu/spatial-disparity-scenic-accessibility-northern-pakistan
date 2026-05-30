@@ -114,4 +114,4 @@ CURRENT LIMITATION AND NEXT PHASE
 
 EXECUTION COMMAND
 From repository root:
-/home/wasif/miniconda3/envs/sds/bin/python spi_gb_north/scripts/preprocess_full_study.py
+python scripts/preprocess_full_study.py
