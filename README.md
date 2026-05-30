@@ -1,4 +1,4 @@
-# Scenic Potential and Accessibility Analysis
+# Spatial Disparity Between Scenic Potential and Road Accessibility in Northern Pakistan
 
 This project computes a Scenic Potential Index (SPI) and Accessibility Index (AI) for tehsils across Gilgit-Baltistan, northern Khyber Pakhtunkhwa, and Azad Jammu & Kashmir. It identifies priority regions where high scenic potential overlaps with low road accessibility.
 
@@ -34,6 +34,24 @@ notebooks/final_spi_ai_submission.ipynb
 ```
 
 The notebook resolves the project root automatically when launched from the repository root or a child folder. Generated outputs are written to `outputs/` and `data/processed/`.
+
+## Results
+
+### Scenic Potential
+
+![Scenic Potential Index maps](outputs/figures/poc_scenic_spi_maps.png)
+
+### Scenic Potential and Accessibility
+
+![SPI and Accessibility maps](outputs/figures/pilot_ai_spi_maps.png)
+
+### Priority Regions
+
+![Priority high-scenic low-accessibility regions](outputs/processed/pilot_priority_map_v2.png)
+
+### Spatial Clustering
+
+![Local spatial autocorrelation clusters](outputs/figures/pilot_lisa_clusters.png)
 
 ## Setup
 
