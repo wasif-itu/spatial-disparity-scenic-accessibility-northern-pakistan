@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Generated geospatial data and caches
+cache/
+data/cache/
+data/interim/
+data/raw/**/*.tif
+data/raw/**/*.gpkg
+data/raw/**/*.shp
+data/raw/**/*.shx
+data/raw/**/*.dbf
+data/raw/**/*.prj
+data/raw/**/*.cpg
+data/raw/**/*.sbn
+data/raw/**/*.sbx
+data/raw/**/*.xml
+
+# Large generated outputs
+data/processed/*.tif
+data/processed/*.gpkg
+data/processed/*.geojson
+outputs/**/*.tif
+
+# LaTeX build artifacts
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out

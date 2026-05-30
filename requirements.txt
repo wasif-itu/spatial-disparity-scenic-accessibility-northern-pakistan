@@ -1,0 +1,11 @@
+geopandas
+rasterio
+numpy
+pandas
+scipy
+matplotlib
+libpysal
+esda
+statsmodels
+jupyter
+notebook
